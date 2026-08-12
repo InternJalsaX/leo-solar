@@ -13,6 +13,11 @@ import { About } from './pages/About';
 import { ProcessPage } from './pages/ProcessPage';
 import { InsightsPage } from './pages/InsightsPage';
 import { ContactPage } from './pages/ContactPage';
+import { FaqPage } from './pages/FaqPage';
+
+import { ReactLenis } from 'lenis/react';
+import { LanguageProvider } from './context/LanguageContext';
+import './locale-indic.css';
 
 // Scroll to top helper on route change
 function ScrollToTop() {
@@ -27,11 +32,13 @@ function ScrollToTop() {
 
 export function App() {
   return (
-    <Router>
-      <ScrollToTop />
-      <div className="min-h-screen flex flex-col bg-white text-slate-900 font-sans selection:bg-[#0077C8] selection:text-white">
-        {/* Navigation */}
-        <Navbar />
+    <LanguageProvider>
+      <ReactLenis root>
+        <Router>
+          <ScrollToTop />
+        <div className="min-h-screen flex flex-col bg-white text-slate-900 font-sans selection:bg-[#0077C8] selection:text-white">
+          {/* Navigation */}
+          <Navbar />
 
         {/* Main Content Area */}
         <main className="flex-grow">
@@ -44,6 +51,7 @@ export function App() {
             <Route path="/about" element={<About />} />
             <Route path="/process" element={<ProcessPage />} />
             <Route path="/insights" element={<InsightsPage />} />
+            <Route path="/faqs" element={<FaqPage />} />
             <Route path="/contact" element={<ContactPage />} />
             {/* Fallback to Home */}
             <Route path="*" element={<Home />} />
@@ -54,6 +62,8 @@ export function App() {
         <Footer />
       </div>
     </Router>
+  </ReactLenis>
+</LanguageProvider>
   );
 }
 

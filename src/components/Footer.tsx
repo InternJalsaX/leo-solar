@@ -4,7 +4,10 @@ import { Logo } from './Logo';
 import { Phone, Mail, MapPin, Clock, ShieldCheck, ArrowUpRight } from 'lucide-react';
 import { solutionsData } from '../data/solutionsData';
 
+import { useLanguage } from '../context/LanguageContext';
+
 export const Footer: React.FC = () => {
+  const { t } = useLanguage();
   return (
     <footer className="bg-slate-900 text-slate-300 pt-16 pb-24 lg:pb-12 border-t border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -16,7 +19,7 @@ export const Footer: React.FC = () => {
               <Logo />
             </div>
             <p className="text-sm text-slate-400 leading-relaxed max-w-sm">
-              LEO Solar is a premier energy technology and solar engineering enterprise delivering high-efficiency turnkey PV infrastructure for commercial, industrial, and luxury residential clients.
+              {t('footer.description')}
             </p>
 
             <div className="pt-2 flex flex-wrap gap-2">
@@ -104,7 +107,7 @@ export const Footer: React.FC = () => {
         {/* Bottom Credits */}
         <div className="pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500 gap-4">
           <div>
-            © {new Date().getFullYear()} LEO Solar Enterprises. All rights reserved. Precision Solar Engineering & Infrastructure.
+            © {new Date().getFullYear()} LEO Solar. All rights reserved. Precision Solar Engineering & Infrastructure.
           </div>
           <div className="flex items-center space-x-6">
             <span className="hover:text-slate-400 cursor-pointer">Privacy Policy</span>

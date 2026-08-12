@@ -11,6 +11,7 @@ import {
   Send, 
   Sparkles
 } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 
 interface RFQState {
   powering: string;
@@ -27,6 +28,7 @@ interface RFQState {
 }
 
 export const SmartRFQWizard: React.FC = () => {
+  const { language } = useLanguage();
   const routerState = useLocation().state as any;
 
   const [step, setStep] = useState<number>(1);
@@ -38,12 +40,12 @@ export const SmartRFQWizard: React.FC = () => {
     location: routerState?.pinCode ? `PIN ${routerState.pinCode}` : '',
     pinCode: routerState?.pinCode || '',
     monthlyBill: routerState?.monthlyBill || 15000,
-    roofType: routerState?.roofType || 'Concrete Flat',
-    roofArea: routerState?.roofArea ? `${routerState.roofArea} sq ft` : '1,200 sq ft',
-    requirement: 'New Installation',
+    roofType: 'Concrete Flat',
+    roofArea: '500 - 1000 sq ft',
+    requirement: 'Maximum Savings & Net Metering',
     fullName: '',
     phone: '',
-    email: '',
+    email: routerState?.userEmail || '',
     notes: ''
   });
 
@@ -74,13 +76,15 @@ export const SmartRFQWizard: React.FC = () => {
     setIsSubmitted(true);
   };
 
+  const isTe = language === 'te';
+
   const stepsList = [
-    { num: '01', title: 'Powering' },
-    { num: '02', title: 'Location' },
-    { num: '03', title: 'Usage' },
-    { num: '04', title: 'Property' },
-    { num: '05', title: 'Requirement' },
-    { num: '06', title: 'Contact' }
+    { num: '01', title: isTe ? 'భవనం రకం' : 'Powering' },
+    { num: '02', title: isTe ? 'ప్రాంతం' : 'Location' },
+    { num: '03', title: isTe ? 'విద్యుత్ వినియోగం' : 'Usage' },
+    { num: '04', title: isTe ? 'రూఫ్ ప్రొఫైల్' : 'Property' },
+    { num: '05', title: isTe ? 'అవసరం' : 'Requirement' },
+    { num: '06', title: isTe ? 'చిరునామా' : 'Contact' }
   ];
 
   if (isSubmitted) {
@@ -149,7 +153,7 @@ export const SmartRFQWizard: React.FC = () => {
           <div className="flex items-center gap-2">
             <Sparkles className="w-4 h-4 text-amber-400" />
             <span className="text-xs font-bold uppercase tracking-wider font-mono text-slate-300">
-              SMART RFQ WIZARD — STEP {step} OF 6
+              Smart RFQ — STEP {step} OF 6
             </span>
           </div>
           <span className="text-xs text-sky-400 font-mono font-bold">

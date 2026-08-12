@@ -14,7 +14,10 @@ import {
   Sparkles
 } from 'lucide-react';
 
+import { useLanguage } from '../context/LanguageContext';
+
 export const Solutions: React.FC = () => {
+  const { t } = useLanguage();
   const location = useLocation();
   const [selectedSolutionId, setSelectedSolutionId] = useState('residential');
 
@@ -51,15 +54,15 @@ export const Solutions: React.FC = () => {
       {/* Page Header Banner */}
       <section className="bg-slate-900 text-white py-16 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-slate-800 text-amber-400 border border-slate-700 rounded-full text-xs font-bold font-mono">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-slate-800 text-[#38BDF8] border border-slate-700 rounded-full text-xs font-bold font-mono">
             <Sparkles className="w-3.5 h-3.5" />
-            ENGINEERING CAPABILITIES & SERVICES
+            {t('solutions.bannerEyebrow')}
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold font-heading text-white tracking-tight">
-            Solar Infrastructure Solutions
+            {t('solutions.bannerTitle')}
           </h1>
           <p className="text-slate-300 text-base max-w-2xl">
-            Custom engineered PV systems tailored for luxury homes, commercial towers, manufacturing facilities, warehouses, and ground utility farms.
+            {t('solutions.bannerDesc')}
           </p>
         </div>
       </section>

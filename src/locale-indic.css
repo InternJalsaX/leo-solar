@@ -1,0 +1,12 @@
+@import "@fontsource-variable/noto-sans-telugu";
+
+/* Indic / Telugu locale typography override per jalsy-i18n guidelines.
+   Inert unless lang="te" is active. Prevents clipped matras & shirorekha. */
+html[lang="te"] {
+  font-family: "Noto Sans Telugu Variable", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html[lang="te"] :is(h1, h2, h3, h4, p, li, span, div, button, a) {
+  line-height: 1.45;
+  letter-spacing: normal;
+}

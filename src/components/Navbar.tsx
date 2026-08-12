@@ -7,7 +7,7 @@ import {
   X, 
   Phone, 
   Calculator, 
-  Send, 
+  Send,
   ArrowRight,
   Home as HomeIcon,
   Building2,
@@ -18,8 +18,11 @@ import {
   MessageSquare
 } from 'lucide-react';
 import { solutionsData } from '../data/solutionsData';
+import { PillButton } from './ui/pill-button';
+import { useLanguage } from '../context/LanguageContext';
 
 export const Navbar: React.FC = () => {
+  const { language, setLanguage, t } = useLanguage();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [solutionsDropdownOpen, setSolutionsDropdownOpen] = useState(false);
@@ -46,14 +49,15 @@ export const Navbar: React.FC = () => {
   }, [location.pathname]);
 
   const navLinks = [
-    { name: 'Home', path: '/' },
-    { name: 'Solutions', path: '/solutions', hasDropdown: true },
-    { name: 'Projects', path: '/projects' },
-    { name: 'Calculator', path: '/calculator' },
-    { name: 'Process', path: '/process' },
-    { name: 'About', path: '/about' },
-    { name: 'Insights', path: '/insights' },
-    { name: 'Contact', path: '/contact' }
+    { name: t('nav.home'), path: '/' },
+    { name: t('nav.solutions'), path: '/solutions', hasDropdown: true },
+    { name: t('nav.projects'), path: '/projects' },
+    { name: t('nav.calculator'), path: '/calculator' },
+    { name: t('nav.process'), path: '/process' },
+    { name: t('nav.faqs'), path: '/faqs' },
+    { name: t('nav.about'), path: '/about' },
+    { name: t('nav.insights'), path: '/insights' },
+    { name: t('nav.contact'), path: '/contact' }
   ];
 
   const getIcon = (iconName: string) => {
@@ -191,24 +195,40 @@ export const Navbar: React.FC = () => {
 
             {/* Desktop Action Buttons */}
             <div className="hidden lg:flex items-center space-x-3">
+              {/* Language Switcher (jalsy-i18n) */}
+              <button
+                type="button"
+                onClick={() => setLanguage(language === 'en' ? 'te' : 'en')}
+                className="px-3 py-1.5 text-xs font-extrabold rounded-full border border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-800 transition-colors flex items-center gap-1.5 cursor-pointer font-mono"
+                title="Switch Language / భాషను మార్చండి"
+              >
+                <span className={language === 'en' ? 'text-[#0077C8] font-black' : 'text-slate-500'}>EN</span>
+                <span className="text-slate-300">|</span>
+                <span className={language === 'te' ? 'text-[#0077C8] font-black' : 'text-slate-500'}>తెలుగు</span>
+              </button>
+
               <Link
                 to="/calculator"
                 className="flex items-center gap-2 px-3.5 py-2 text-xs font-bold text-slate-700 hover:text-[#0077C8] bg-slate-100 hover:bg-slate-200/80 rounded-lg transition-colors border border-slate-200"
               >
-                <Calculator className="w-4 h-4 text-[#F5A623]" />
-                <span>Calculator</span>
+                <Calculator className="w-4 h-4 text-[#0077C8]" />
+                <span>{t('nav.calculator')}</span>
               </Link>
-              <Link
-                to="/request-quote"
-                className="flex items-center gap-2 px-4 py-2.5 text-xs font-extrabold text-white bg-[#0077C8] hover:bg-[#005FA3] rounded-lg shadow-sm transition-all transform hover:-translate-y-0.5 active:translate-y-0 uppercase tracking-wider"
-              >
-                <Send className="w-3.5 h-3.5" />
-                <span>GET A QUOTE</span>
-              </Link>
+              <PillButton to="/request-quote" variant="filled" size="sm">
+                {t('nav.getQuote').toUpperCase()}
+              </PillButton>
             </div>
 
-            {/* Mobile Hamburger Toggle Button */}
+            {/* Mobile Action Buttons */}
             <div className="flex lg:hidden items-center space-x-2">
+              <button
+                type="button"
+                onClick={() => setLanguage(language === 'en' ? 'te' : 'en')}
+                className="px-2.5 py-1 text-xs font-extrabold rounded-full border border-slate-300 bg-slate-50 text-slate-800 font-mono"
+              >
+                {language === 'en' ? 'తెలుగు' : 'EN'}
+              </button>
+
               <Link
                 to="/request-quote"
                 className="px-3 py-1.5 text-xs font-extrabold text-white bg-[#0077C8] rounded-md"

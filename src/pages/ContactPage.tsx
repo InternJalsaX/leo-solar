@@ -2,22 +2,25 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Clock, MessageSquare, Send, Sparkles } from 'lucide-react';
 
+import { useLanguage } from '../context/LanguageContext';
+
 export const ContactPage: React.FC = () => {
+  const { t } = useLanguage();
   return (
     <div className="space-y-12 pb-16 bg-white">
       
       {/* Header Banner */}
       <section className="bg-slate-900 text-white py-14 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-slate-800 text-amber-400 border border-slate-700 rounded-full text-xs font-bold font-mono">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-slate-800 text-[#38BDF8] border border-slate-700 rounded-full text-xs font-bold font-mono">
             <Sparkles className="w-3.5 h-3.5" />
-            DIRECT ENGINEERING HEADQUARTERS
+            {t('contact.bannerEyebrow')}
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold font-heading text-white tracking-tight">
-            Contact LEO Solar Engineers
+            {t('contact.bannerTitle')}
           </h1>
           <p className="text-slate-300 text-base max-w-2xl">
-            Direct communication channels for site audits, commercial proposals, grid compliance inquiries, and instant WhatsApp support.
+            {t('contact.bannerDesc')}
           </p>
         </div>
       </section>

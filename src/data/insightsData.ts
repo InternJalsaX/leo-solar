@@ -37,7 +37,7 @@ export const insightsData: InsightArticle[] = [
     readTime: '8 min read',
     date: 'January 2026',
     author: 'Financial Structuring Team',
-    summary: 'How commercial enterprises and manufacturing companies can monetize 40% tax depreciation in Year 1 to achieve sub-3-year solar payback.',
+    summary: 'How commercial facilities and manufacturing companies can monetize 40% tax depreciation in Year 1 to achieve sub-3-year solar payback.',
     image: 'https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=1200&q=80',
     content: [
       'Investing in rooftop or ground-mounted captive solar infrastructure is not merely an energy cost reduction initiative — it is one of the most lucrative corporate tax optimization tools available under current tax frameworks.',

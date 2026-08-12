@@ -1,23 +1,27 @@
 import React from 'react';
 import { SmartRFQWizard } from '../components/SmartRFQWizard';
-import { Sparkles, ShieldCheck, Clock, CheckCircle2 } from 'lucide-react';
+import { ShieldCheck, Clock, CheckCircle2 } from 'lucide-react';
 
 export const RequestQuotePage: React.FC = () => {
   return (
     <div className="space-y-12 pb-16 bg-white">
       
       {/* Header Banner */}
-      <section className="bg-slate-900 text-white py-14 border-b border-slate-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-slate-800 text-amber-400 border border-slate-700 rounded-full text-xs font-bold font-mono">
-            <Sparkles className="w-3.5 h-3.5" />
-            GUIDED SMART RFQ SYSTEM
-          </div>
-          <h1 className="text-3xl sm:text-5xl font-extrabold font-heading text-white tracking-tight">
-            Request a Solar Brief & Proposal
+      <section className="bg-slate-900 text-white py-16 border-b border-slate-800 overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-3 animate-slide-in-left">
+
+          {/* BIG Smart RFQ Headline with Slide-in Left Fade-in Animation */}
+          <h1 className="text-5xl sm:text-7xl md:text-8xl font-black font-heading text-white tracking-tight uppercase leading-none">
+            Smart RFQ
           </h1>
-          <p className="text-slate-300 text-base max-w-2xl">
-            A guided 6-step questionnaire that gathers your facility scope, load requirement, and roof profile to generate a customized engineering brief.
+
+          {/* Subtext below big font */}
+          <p className="text-lg sm:text-2xl font-extrabold font-mono text-[#38BDF8] tracking-wider uppercase pt-1">
+            smart request for quote
+          </p>
+
+          <p className="text-slate-300 text-base max-w-2xl font-normal pt-2">
+            A guided questionnaire that gathers your facility scope, load requirement, and roof profile to generate a customized engineering brief.
           </p>
         </div>
       </section>

@@ -3,7 +3,10 @@ import { insightsData } from '../data/insightsData';
 import type { InsightArticle } from '../data/insightsData';
 import { Sparkles, Clock, ArrowRight, X } from 'lucide-react';
 
+import { useLanguage } from '../context/LanguageContext';
+
 export const InsightsPage: React.FC = () => {
+  const { t } = useLanguage();
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [activeArticle, setActiveArticle] = useState<InsightArticle | null>(null);
 
@@ -19,15 +22,15 @@ export const InsightsPage: React.FC = () => {
       {/* Header Banner */}
       <section className="bg-slate-900 text-white py-16 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-slate-800 text-amber-400 border border-slate-700 rounded-full text-xs font-bold font-mono">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-slate-800 text-[#38BDF8] border border-slate-700 rounded-full text-xs font-bold font-mono">
             <Sparkles className="w-3.5 h-3.5" />
-            EDITORIAL RESOURCE CENTER
+            {t('insights.bannerEyebrow')}
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold font-heading text-white tracking-tight">
-            Solar Technology & Economics Insights
+            {t('insights.bannerTitle')}
           </h1>
           <p className="text-slate-300 text-base max-w-2xl">
-            In-depth engineering analyses, tax depreciation economics, N-type TOPCon module guides, and DISCOM policy updates.
+            {t('insights.bannerDesc')}
           </p>
         </div>
       </section>

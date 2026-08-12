@@ -3,22 +3,25 @@ import { InteractiveProcessStepper } from '../components/InteractiveProcessStepp
 import { Sparkles, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
+import { useLanguage } from '../context/LanguageContext';
+
 export const ProcessPage: React.FC = () => {
+  const { t } = useLanguage();
   return (
     <div className="space-y-12 pb-16 bg-white">
       
       {/* Header Banner */}
       <section className="bg-slate-900 text-white py-16 border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 bg-slate-800 text-amber-400 border border-slate-700 rounded-full text-xs font-bold font-mono">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-slate-800 text-[#38BDF8] border border-slate-700 rounded-full text-xs font-bold font-mono">
             <Sparkles className="w-3.5 h-3.5" />
-            END-TO-END PROJECT LIFECYCLE
+            {t('process.bannerEyebrow')}
           </div>
           <h1 className="text-3xl sm:text-5xl font-extrabold font-heading text-white tracking-tight">
-            How LEO Solar Works
+            {t('process.bannerTitle')}
           </h1>
           <p className="text-slate-300 text-base max-w-2xl">
-            A transparent 6-stage engineering journey from initial feasibility analysis and 3D LiDAR drone mapping to DISCOM net-metering and 25-year SCADA telemetry.
+            {t('process.bannerDesc')}
           </p>
         </div>
       </section>
