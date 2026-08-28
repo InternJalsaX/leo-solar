@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "brand": {
+    "name": "LEO SOLAR",
+    "legalName": "LEO Solar Infrastructure Pvt Ltd",
+    "tagline": "Solar Intelligence. Maximum Savings.",
+    "shortDescription": "Engineered rooftop solar installations for commercial facilities and luxury residential estates.",
+    "longDescription": "LEO Solar is an ISO 9001:2015 certified & MNRE-empanelled solar EPC and energy technology enterprise. We design, engineer, and commission high-efficiency Tier-1 TOPCon rooftop solar power plants with 3D LiDAR shade auditing, DISCOM net-metering approvals, ₹78,000 PM Surya Ghar DBT subsidies, and 25-year SCADA IoT telemetry.",
+    "established": 2014,
+    "industry": "Commercial & Residential Solar EPC / Clean Energy Technology",
+    "certification": [
+      "ISO 9001:2015 Certified Quality Management System",
+      "MNRE Empanelled Channel Partner",
+      "CEA & DISCOM Grid Compliance Certified"
+    ]
+  },
+  "positioning": {
+    "mission": "To deliver precision-engineered solar power infrastructure that reduces operational electricity costs by up to 85% while guaranteeing 25-year system performance.",
+    "vision": "To lead South India's commercial energy transition through 3D drone precision, financial transparency, and industrial-grade solar reliability.",
+    "pillars": [
+      {
+        "name": "Precision Engineering",
+        "description": "3D LiDAR drone shade auditing, zero-penetration Klip-Lok mounting, and millimeter-accurate string design."
+      },
+      {
+        "name": "Financial Transparency",
+        "description": "DISCOM net-metering, 40% Section 32AC accelerated tax depreciation, and ₹78,000 direct bank transfer (DBT) subsidies."
+      },
+      {
+        "name": "Uncompromising Reliability",
+        "description": "Tier-1 TOPCon panels, multi-MPPT inverters, 25-year Performance Ratio (PR > 81%) SLA, and live SCADA IoT telemetry."
+      },
+      {
+        "name": "Clean Eco-Stewardship",
+        "description": "Verified Scope 2 carbon offset tracking, ESG benchmarking, and RE100 sustainability compliance."
+      }
+    ]
+  },
+  "personality": {
+    "traits": [
+      "Engineering-Led",
+      "Quantitative & Data-Driven",
+      "Industrial-Grade Robust",
+      "Bilingual & Accessible"
+    ],
+    "tone": {
+      "overall": "Authoritative, Confident, Technical yet Clear, Financially Precise",
+      "voiceMatrix": {
+        "professional": "Direct, evidence-backed claims using exact metrics (kWp, kWh, ₹ ROI, PR %).",
+        "accessible": "Clear explanations of complex DISCOM regulations and PM Surya Ghar subsidy schemes.",
+        "forbiddenTone": [
+          "No pushy sales gimmicks",
+          "No vague eco-buzzwords ('green magic')",
+          "No inaccurate brand names (strictly 'LEO SOLAR', never 'Leo Solar Engineering' or 'Leo Enterprises')",
+          "No em dashes in website or ad copy"
+        ]
+      }
+    }
+  },
+  "visualIdentity": {
+    "logo": {
+      "emblemPath": "public/leo-solar-logo.jpg",
+      "elements": {
+        "sunburst": "Yellow rays representing solar radiation and energy harvest.",
+        "sphere": "Blue solar cell sphere representing high-tech silicon PV technology.",
+        "leaf": "Green eco-leaf representing carbon offsets and environmental stewardship."
+      },
+      "clearSpace": "Minimum 20px padding around emblem on digital, 10mm on print.",
+      "minimumWidth": {
+        "digital": "160px (emblem + text)",
+        "print": "35mm"
+      },
+      "rules": [
+        "Always render official emblem image with crisp LEO SOLAR typography.",
+        "Do not alter emblem color balance or warp ratio.",
+        "Use dark background container when placed on dark UI sections."
+      ]
+    },
+    "colorPalette": {
+      "primary": {
+        "name": "LEO Blue",
+        "hex": "#0077C8",
+        "rgb": "rgb(0, 119, 200)",
+        "cmyk": "100, 40, 0, 0",
+        "pantone": "2194 C",
+        "usage": "Primary brand color, buttons, key headings, primary accents"
+      },
+      "accentSky": {
+        "name": "Solar Cyan / Sky",
+        "hex": "#38BDF8",
+        "rgb": "rgb(56, 189, 248)",
+        "cmyk": "60, 0, 0, 0",
+        "pantone": "298 C",
+        "usage": "SCADA telemetry metrics, active badges, dark mode highlights"
+      },
+      "accentGold": {
+        "name": "Solar Gold / Amber",
+        "hex": "#F59E0B",
+        "rgb": "rgb(245, 158, 11)",
+        "cmyk": "0, 35, 100, 0",
+        "pantone": "130 C",
+        "usage": "Subsidy highlights, government scheme badges, warning/star icons"
+      },
+      "ecoGreen": {
+        "name": "Eco Leaf Green",
+        "hex": "#10B981",
+        "rgb": "rgb(16, 185, 129)",
+        "cmyk": "80, 0, 70, 0",
+        "pantone": "354 C",
+        "usage": "CO2 carbon savings, verified payback, positive financial ROI"
+      },
+      "darkObsidian": {
+        "name": "Industrial Obsidian",
+        "hex": "#090606",
+        "rgb": "rgb(9, 6, 6)",
+        "usage": "Dark background sections, footer, primary dark cards"
+      },
+      "darkPanel": {
+        "name": "Panel Slate Charcoal",
+        "hex": "#120E0E",
+        "rgb": "rgb(18, 14, 14)",
+        "usage": "Calculator container background, dark telemetry panels"
+      },
+      "lightBackground": {
+        "name": "Pure Crisp Light",
+        "hex": "#FFFFFF",
+        "rgb": "rgb(255, 255, 255)",
+        "usage": "Primary light section backgrounds, body background"
+      },
+      "textPrimary": {
+        "name": "Deep Slate Text",
+        "hex": "#0F172A",
+        "rgb": "rgb(15, 23, 42)",
+        "usage": "Primary body text on light backgrounds, main headings"
+      }
+    },
+    "typography": {
+      "headings": {
+        "family": "Outfit / Inter / Sans-serif",
+        "weights": ["800 (ExtraBold)", "900 (Black)"],
+        "casing": "UPPERCASE for eyebrows and main heroes",
+        "letterSpacing": "tracking-tight (-0.025em)"
+      },
+      "body": {
+        "family": "Inter Variable / System UI",
+        "weights": ["400 (Regular)", "500 (Medium)", "600 (SemiBold)"],
+        "lineHeight": "1.5 to 1.6"
+      },
+      "monospaceTelemetry": {
+        "family": "JetBrains Mono / Fira Code / System Monospace",
+        "weights": ["700 (Bold)", "800 (ExtraBold)"],
+        "usage": "System kWp capacity, annual kWh generation, DISCOM tariffs, ₹ savings"
+      },
+      "teluguScript": {
+        "family": "Noto Sans Telugu Variable",
+        "package": "@fontsource-variable/noto-sans-telugu",
+        "cssRule": "html[lang='te'] { line-height: 1.45 !important; letter-spacing: normal !important; }",
+        "notes": "Line-height 1.45 prevents matra clipping; letter-spacing normal preserves conjunct glyphs."
+      }
+    },
+    "geometryAndUIPhysics": {
+      "borderRadius": {
+        "cards": "16px (rounded-2xl)",
+        "containers": "24px (rounded-3xl)",
+        "badges": "9999px (rounded-full)",
+        "buttons": "12px (rounded-xl)"
+      },
+      "borders": {
+        "lightMode": "1px solid #E2E8F0 (border-slate-200)",
+        "darkMode": "1px solid #1E293B (border-slate-800)"
+      },
+      "shadows": {
+        "subtle": "0 4px 6px -1px rgba(0,0,0,0.1)",
+        "panel": "0 25px 50px -12px rgba(0,0,0,0.25)"
+      }
+    }
+  },
+  "platformGuidelines": {
+    "website": {
+      "framework": "React, Vite, Tailwind CSS, TypeScript",
+      "devPort": 5180,
+      "strictPort": true,
+      "i18n": "Bilingual (English & Telugu) with native script toggle ('EN | తెలుగు')",
+      "heroRule": "Hero right section features pure high-res solar array image (public/solar-hero-blue.jpg) with zero text overlays"
+    },
+    "socialMediaInstagram": {
+      "aspectRatios": ["1:1 (Square)", "4:5 (Portrait Feed)", "9:16 (Story/Reel)"],
+      "visualTheme": "3D drone roof shots with crisp dark stats overlay card",
+      "contentPillars": [
+        "Field Case Studies (kWp, Location, Annual ₹ Savings)",
+        "PM Surya Ghar Scheme Guidance (₹78k DBT breakdown)",
+        "Technical Telemetry (TOPCon vs PERC efficiency, SCADA graphs)",
+        "Client Video Reviews & Drone B-Roll"
+      ]
+    },
+    "digitalAds": {
+      "googleDisplay": "Focus on 85% bill reduction, DISCOM net-metering & ₹78k subsidy",
+      "metaAds": "Carousels featuring before/after electricity bills and real warehouse installations",
+      "primaryCTAs": [
+        "Calculate Solar Savings",
+        "Claim ₹78,000 Govt Subsidy",
+        "Request Smart Brief"
+      ]
+    },
+    "printAndCollateral": {
+      "siteBanners": "LEO Blue background with high-contrast White & Yellow text",
+      "engineeringHandbooks": "3D CAD diagrams with JetBrains Mono spec callouts",
+      "businessCards": "Matte dark charcoal with spot-UV logo emblem"
+    }
+  },
+  "jalsyIntegration": {
+    "slopSensitivity": 0.85,
+    "slopReasoning": "B2B Commercial & Industrial Energy EPC — template-looking designs destroy high-ticket client trust.",
+    "forbiddenList": [
+      "No em dashes in website or ad text",
+      "No text boxes overlapping key photo subjects",
+      "No soft pastel gradients or clip-art sun icons",
+      "No unverified generic greenwashing buzzwords",
+      "No incorrect brand names (strictly 'LEO SOLAR')"
+    ]
+  }
+}
