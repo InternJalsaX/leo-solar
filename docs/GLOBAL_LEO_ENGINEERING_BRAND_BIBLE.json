@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "brand": {
+    "name": "GLOBAL VISION LEO ENGINEERING",
+    "shortName": "GLOBAL LEO ENGG",
+    "legalName": "Global Vision Leo Engineering Private Limited",
+    "tagline": "Maritime Precision. Defense Power. Heavy Engineering Excellence.",
+    "shortDescription": "Multi-disciplinary heavy engineering enterprise specializing in Marine Engineering, Defense Manufacturing, Industrial AMCs, and Utility Energy Infrastructure.",
+    "longDescription": "Global Vision Leo Engineering Private Limited is an ISO 9001:2015 certified heavy engineering corporation. Built on deep expertise across maritime fleet maintenance, naval propulsion, defense-grade machinery, plant Annual Maintenance Contracts (AMC), and utility energy systems, Global LEO ENGG establishes an authoritative market perception of industrial capability and global execution.",
+    "established": 2012,
+    "industry": "Heavy Industrial Engineering / Marine & Naval Systems / Defense Contracting / Enterprise AMC",
+    "certifications": [
+      "ISO 9001:2015 Quality Management System",
+      "ISO 45001:2018 Occupational Health & Safety",
+      "MIL-SPEC Defense Equipment Manufacturing Compliance",
+      "Directorate General of Shipping (DGS) & Maritime Bureau Approved"
+    ]
+  },
+  "positioning": {
+    "perceptionStatement": "Creating a formidable perception of global engineering authority, heavy industrial capability, and mission-critical reliability.",
+    "mission": "To engineer, maintain, and defend mission-critical industrial assets across marine fleets, defense installations, heavy manufacturing plants, and utility power grids with zero-compromise precision.",
+    "vision": "To be the premier multi-disciplinary heavy engineering conglomerate recognized globally for naval innovation, defense equipment manufacturing, and turnkey asset lifecycle AMC contracts.",
+    "pillars": [
+      {
+        "name": "Marine & Naval Engineering (Main Focus)",
+        "description": "Shipyard vessel retrofits, naval propulsion system overhauls, hull structural integrity, offshore oil & gas maintenance, and maritime electro-mechanical engineering."
+      },
+      {
+        "name": "Defense Equipment Contracting",
+        "description": "Precision heavy machinery fabrication, tactical infrastructure components, MIL-SPEC compliant electro-mechanical systems for defense applications."
+      },
+      {
+        "name": "Enterprise AMC & Asset Maintenance",
+        "description": "Turnkey Industrial Annual Maintenance Contracts (AMC), 24/7 predictive condition monitoring, SCADA IoT telemetry, plant overhauls, and zero-downtime SLAs."
+      },
+      {
+        "name": "Solar & Heavy Utility Infrastructure",
+        "description": "High-voltage substations, utility-scale renewable energy integration, industrial hybrid BESS, and grid-synchronised power infrastructure."
+      }
+    ]
+  },
+  "personality": {
+    "traits": [
+      "Maritime-Grade Formidable",
+      "Defense-Spec Precise",
+      "Industrial & Heavy-Duty",
+      "Perception-Driven & Statement-Making"
+    ],
+    "tone": {
+      "overall": "Commanding, Highly Technical, Executive, Robust, Uncompromising",
+      "voiceMatrix": {
+        "corporate": "Formal, authoritative, grounded in naval architecture and mechanical standards.",
+        "technical": "Precise engineering metrics (knots, MW, MIL-STD, MTBF, SCADA uptime, ISO standards).",
+        "forbiddenTone": [
+          "No casual or informal jargon ('cool gadgets', 'easy fixes')",
+          "No weak or hesitant language ('we try to deliver')",
+          "No confusion with consumer-only solar products",
+          "No em dashes in website or marketing copy"
+        ]
+      }
+    }
+  },
+  "visualIdentity": {
+    "logo": {
+      "emblemPath": "public/global-leo-engineering-logo.jpg",
+      "elements": {
+        "cogwheel": "Dark Navy Industrial Cogwheel (#06234B) representing heavy manufacturing, mechanical precision, and multi-disciplinary engineering.",
+        "wedgeShield": "Heavy Industrial Orange Wedge (#E8500E) representing energy, marine power, and forward directional momentum.",
+        "eyeCore": "White inner ring with Navy center core representing Global Vision, precision optics, and mission control.",
+        "typography": "Classic Serif 'GLOBAL VISION LEO' in Navy paired with uppercase 'ENGINEERING PRIVATE LIMITED' in Vibrant Orange."
+      },
+      "clearSpace": "Minimum 24px padding around logo on digital, 12mm on print.",
+      "minimumWidth": {
+        "digital": "200px (full stacked logo)",
+        "print": "45mm"
+      },
+      "rules": [
+        "Always preserve exact Pantone color balance: Maritime Navy and Heavy Orange.",
+        "On dark backgrounds, render white background container or inverted light typography.",
+        "Do not alter the proportion of the top cogwheel emblem relative to the text."
+      ]
+    },
+    "colorPalette": {
+      "primaryNavy": {
+        "name": "Maritime Navy Blue",
+        "hex": "#06234B",
+        "rgb": "rgb(6, 35, 75)",
+        "cmyk": "100, 85, 35, 35",
+        "pantone": "281 C",
+        "usage": "Primary brand identity, primary cogwheel, executive headings, top navigation"
+      },
+      "industrialOrange": {
+        "name": "Heavy Industrial Orange",
+        "hex": "#E8500E",
+        "rgb": "rgb(232, 80, 14)",
+        "cmyk": "0, 80, 100, 0",
+        "pantone": "1655 C",
+        "usage": "Primary accent, logo wedge, call-to-action buttons, key metric badges"
+      },
+      "steelObsidian": {
+        "name": "Deep Steel Obsidian",
+        "hex": "#0B132B",
+        "rgb": "rgb(11, 19, 43)",
+        "usage": "Dark industrial section background, command center dashboard panels"
+      },
+      "armourGray": {
+        "name": "Armour Slate Gray",
+        "hex": "#1C2541",
+        "rgb": "rgb(28, 37, 65)",
+        "usage": "Secondary dark card background, technical spec tables, borders"
+      },
+      "platinumLight": {
+        "name": "Platinum Industrial Light",
+        "hex": "#F4F6F9",
+        "rgb": "rgb(244, 246, 249)",
+        "usage": "Light section backgrounds, container panels"
+      },
+      "textPrimary": {
+        "name": "Navy Slate Text",
+        "hex": "#0F172A",
+        "rgb": "rgb(15, 23, 42)",
+        "usage": "Primary body copy and light mode text"
+      }
+    },
+    "typography": {
+      "headings": {
+        "family": "Cinzel / Playfair Display / Outfit / Serif & Bold Sans",
+        "weights": ["700 (Bold)", "800 (ExtraBold)", "900 (Black)"],
+        "casing": "UPPERCASE for primary headers and corporate titles",
+        "letterSpacing": "tracking-wider (0.05em)"
+      },
+      "body": {
+        "family": "Inter Variable / System UI",
+        "weights": ["400 (Regular)", "500 (Medium)", "600 (SemiBold)"],
+        "lineHeight": "1.6"
+      },
+      "monospaceTelemetry": {
+        "family": "JetBrains Mono / System Monospace",
+        "weights": ["700 (Bold)"],
+        "usage": "Vessel telemetry, RPM, MIL-SPEC codes, MTBF hours, AMC contract values"
+      }
+    },
+    "geometryAndUIPhysics": {
+      "borderRadius": {
+        "cards": "12px (rounded-xl)",
+        "containers": "16px (rounded-2xl)",
+        "buttons": "8px (rounded-lg)"
+      },
+      "borders": {
+        "lightMode": "1px solid #CBD5E1 (border-slate-300)",
+        "darkMode": "1px solid #334155 (border-slate-700)"
+      },
+      "shadows": {
+        "heavy": "0 20px 25px -5px rgba(6, 35, 75, 0.2)"
+      }
+    }
+  },
+  "dashboardSpecification": {
+    "title": "GLOBAL LEO COMMAND CENTER & ENTERPRISE DASHBOARD",
+    "purpose": "Integrated industrial management portal for enterprise clients, naval fleet operators, and industrial plant managers.",
+    "keyModules": [
+      {
+        "module": "Marine Fleet Uptime & Vessel Telemetry",
+        "keywords": ["Vessel Status", "Propulsion Efficiency", "Hull Vibration Metrics", "Docking Schedule", "Marine Class Inspection"]
+      },
+      {
+        "module": "Defense Equipment Contracting & Tracking",
+        "keywords": ["MIL-SPEC Compliance", "Production Queue", "Quality Clearance", "Material Traceability", "Delivery Milestone"]
+      },
+      {
+        "module": "Industrial AMC & Predictive Maintenance",
+        "keywords": ["Active AMC Contracts", "Mean Time Between Failures (MTBF)", "Scheduled O&M", "Emergency Dispatch", "Spare Part Inventory"]
+      },
+      {
+        "module": "Solar & Heavy Utility Energy Telemetry",
+        "keywords": ["MW Generation", "Transformer Thermal Load", "Grid Export Rate", "Carbon Savings Tracker"]
+      }
+    ]
+  },
+  "jalsyIntegration": {
+    "slopSensitivity": 0.9,
+    "slopReasoning": "Heavy industrial, marine & defense engineering enterprise — zero tolerance for template shapes.",
+    "forbiddenList": [
+      "No consumer-focused eco buzzwords",
+      "No em dashes in website or marketing copy",
+      "No weak pastel colors (strictly Navy #06234B & Heavy Orange #E8500E)",
+      "No generic stock images of clip-art gears or unrelated consumer products"
+    ]
+  }
+}
